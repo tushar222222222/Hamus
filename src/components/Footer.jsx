@@ -1,6 +1,5 @@
 import React from "react";
 
-
 export default function Footer() {
   return (
     <footer className="bg-gray-900 text-white mt-5">
@@ -37,7 +36,6 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Contact Info */}
         <div>
           <h3 className="text-xl font-semibold mb-4">Contact</h3>
           <p className="text-gray-400"> Sunsari, Nepal</p>

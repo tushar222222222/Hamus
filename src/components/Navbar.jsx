@@ -8,6 +8,7 @@ export default function Navbar() {
         { name: "Contact", href: "/Contact" },
         { name: "Login", href: "/Login" },
     ];
+    
   return (
     <nav className="bg-blue-600 text-white shadow-md">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
@@ -25,3 +26,6 @@ export default function Navbar() {
     </nav>
   );
 }
+
+
+

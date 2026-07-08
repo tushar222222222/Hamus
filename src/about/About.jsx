@@ -1,6 +1,7 @@
 import React from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import WhyUs from "../components/Whyus";
 
 export default function AboutUs() {
   return (
@@ -19,7 +20,7 @@ export default function AboutUs() {
         <div className="grid md:grid-cols-2 gap-10 items-center">
           <div>
             <img
-              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=700"
+              src="tusar.jpeg"
               alt="About Us"
               className="rounded-2xl shadow-lg w-full"
             />
@@ -75,6 +76,7 @@ export default function AboutUs() {
         </div>
       </div>
     </section>
+    <WhyUs/>
     <Footer/>
     </>
   );

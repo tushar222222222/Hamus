@@ -33,7 +33,7 @@ export default function Hero() {
         </div>
         <div className="md:w-1/2 flex justify-center">
           <img
-            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700"
+            src="mask.jpg"
             alt="Hero"
             className="rounded-2xl shadow-2xl w-full max-w-md"
           />
